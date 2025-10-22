@@ -1,0 +1,47 @@
+<section class="home container">
+  <h2 class="title">Cardápio</h2>
+
+  <div class="category-list">
+    <section class="category">
+      <h3>Bebidas</h3>
+      <div class="items">
+        <article class="item" *ngFor="let item of menu.bebidas">
+          <div class="item-left">
+            <div class="item-name">{{ item.name }}</div>
+            <div class="item-desc">Bebida gelada e refrescante</div>
+            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" />
+          </div>
+          <div class="item-right">{{ item.price }}</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category">
+      <h3>Comidas</h3>
+      <div class="items">
+        <article class="item" *ngFor="let item of menu.comidas">
+          <div class="item-left">
+            <div class="item-name">{{ item.name }}</div>
+            <div class="item-desc">Sabor caseiro</div>
+            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" />
+          </div>
+          <div class="item-right">{{ item.price }}</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category">
+      <h3>Produtos</h3>
+      <div class="items">
+        <article class="item" *ngFor="let item of menu.produtos">
+          <div class="item-left">
+            <div class="item-name">{{ item.name }}</div>
+            <div class="item-desc">Oferta especial</div>
+            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" />
+          </div>
+          <div class="item-right">{{ item.price }}</div>
+        </article>
+      </div>
+    </section>
+  </div>
+</section>

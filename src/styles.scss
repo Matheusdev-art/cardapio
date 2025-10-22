@@ -1,0 +1,34 @@
+/* Global styles: mobile-first layout for QR code menu */
+:root {
+  --brand-red: #c10000;
+  --brand-black: #0b0b0b;
+  --brand-white: #ffffff;
+}
+
+html, body, app-root {
+  height: 100%;
+  margin: 0;
+  background: var(--brand-white);
+}
+
+body {
+  color: #111; /* dark text */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--brand-white);
+}
+
+/* App shell constrained to a mobile width to simulate QR-opened menu */
+.app-shell {
+  max-width: 480px; /* typical mobile width for a QR menu */
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  background: var(--brand-white);
+}
+
+.container { padding: 0 1rem; }
+
+/* make router-outlet content full height */
+main { min-height: calc(100vh - 100px); }
+
