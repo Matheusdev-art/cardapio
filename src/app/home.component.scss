@@ -9,6 +9,20 @@
   text-align: center;
 }
 
+.hero {
+  margin: 0 0 1rem;
+  width: 100%;
+  display: block;
+}
+.hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+  max-height: 360px;
+}
+
 .category-list {
   display: block;
 }
