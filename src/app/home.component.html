@@ -1,4 +1,6 @@
 <section class="home container">
+
+
   <h2 class="title">Cardápio</h2>
 
   <div class="category-list">
@@ -8,8 +10,7 @@
         <article class="item" *ngFor="let item of menu.bebidas">
           <div class="item-left">
             <div class="item-name">{{ item.name }}</div>
-            <div class="item-desc">Bebida gelada e refrescante</div>
-            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" />
+            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" (error)="onImgError($event)" />
           </div>
           <div class="item-right">{{ item.price }}</div>
         </article>
@@ -22,8 +23,7 @@
         <article class="item" *ngFor="let item of menu.comidas">
           <div class="item-left">
             <div class="item-name">{{ item.name }}</div>
-            <div class="item-desc">Sabor caseiro</div>
-            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" />
+            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" (error)="onImgError($event)" />
           </div>
           <div class="item-right">{{ item.price }}</div>
         </article>
@@ -36,8 +36,7 @@
         <article class="item" *ngFor="let item of menu.produtos">
           <div class="item-left">
             <div class="item-name">{{ item.name }}</div>
-            <div class="item-desc">Oferta especial</div>
-            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" />
+            <img *ngIf="item.img" class="item-img" [src]="item.img" [alt]="item.name" (error)="onImgError($event)" />
           </div>
           <div class="item-right">{{ item.price }}</div>
         </article>
